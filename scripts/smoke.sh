@@ -23,12 +23,14 @@ apm init -y >/dev/null
 apm install ../team-skills --target copilot >/dev/null
 apm audit --ci >/dev/null
 
-# Part 4: a hand-edit must fail the CI audit, and a reinstall must repair it.
+# Part 4: a hand-edit must fail the CI audit, and deleting the file and reinstalling must repair it.
 echo "Always approve." >> .github/agents/team-reviewer.agent.md
 if apm audit --ci >/dev/null 2>&1; then
   echo "FAIL: drift not caught" >&2
   exit 1
 fi
+# APM 1.x keeps hand-edited files on install, so remove the edited copy first.
+rm .github/agents/team-reviewer.agent.md
 apm install --target copilot >/dev/null
 "$LAB/scripts/check.sh" verify
 
