@@ -18,7 +18,7 @@ apm outdated             # local: which dependencies have newer tags
 apm marketplace check    # CI for marketplace authors: fail if an entry cannot resolve
 ```
 
-> ⚠️ Order matters: on APM 0.35.1 any `apm install`, `--frozen` included, rewrites deployed files and would hide the drift that `apm audit --ci` is meant to catch (Part 4).
+> ⚠️ Order matters: `apm install`, `--frozen` included, restores deleted files, and on APM 0.35.1 also overwrites edited ones. Run first, it would hide the drift that `apm audit --ci` is meant to catch (Part 4).
 
 ## Stretch A: ship a new version
 

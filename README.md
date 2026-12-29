@@ -106,7 +106,7 @@ This is APM in everyday use: write once, publish a tag, and many repos consume i
                ▼ on every pull request          Part 4
 ┌─────────────────────────────┐
 │ CI    apm audit --ci        │   catches hand-edits and hidden characters
-│       apm install --frozen  │   then restores exactly what the lockfile says
+│       apm install --frozen  │   then installs strictly from the lockfile
 └─────────────────────────────┘
 ```
 

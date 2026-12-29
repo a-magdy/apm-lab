@@ -56,6 +56,6 @@ text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#1f2937}
 <line x1="500" y1="900" x2="500" y2="952" class="ar"/><path d="M491 948 L500 962 L509 948 Z" class="ah"/>
 <rect x="20" y="962" width="960" height="84" rx="18" class="ci"/>
 <text x="46" y="1000" class="ciT" text-anchor="start">CI on every pull request:  1. apm audit --ci    2. apm install --frozen</text>
-<text x="46" y="1030" class="sub" text-anchor="start">catches hand-edits and hidden characters, then restores exactly what the lockfile says  (Part 4)</text>
+<text x="46" y="1030" class="sub" text-anchor="start">catches hand-edits and hidden characters, then installs strictly from the lockfile  (Part 4)</text>
 <text x="46" y="1078" class="sub" text-anchor="start">Part 1 uses a throwaway repo, hack-lab, to practise installing someone else's package: microsoft/apm-sample-package.</text>
 </svg>

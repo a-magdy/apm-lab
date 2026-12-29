@@ -12,7 +12,7 @@ Open `apm.lock.yaml`. For `team-skills` find the resolved commit, the `resolved_
 
 ## 4.2 Restore from the lockfile only
 
-> ⚠️ On APM 0.35.1, `--frozen` and any `apm install` also overwrite hand-edits. (APM 1.x keeps the edit instead: `--frozen` fails and a plain install prints a warning.) Do the drift demo in 4.3 and 4.4 **before** any other install, and do not run `check.sh` between them.
+> ⚠️ On APM 0.35.1, `--frozen` and any `apm install` also overwrite hand-edits to the agent file. (APM 1.x keeps the edit instead: `--frozen` fails and a plain install prints a warning.) Do the drift demo in 4.3 and 4.4 **before** any other install, and do not run `check.sh` between them.
 
 ```bash
 rm -rf apm_modules
